@@ -1,13 +1,13 @@
 👋 ¡Hola! Soy @IVasquezRui
 
-Estudiante de **Ingeniería Informática** en la Universidad Nacional Experimental de las Telecomunicaciones e Informática (UNETI), con 21 años y cursando los primeros semestres. Me define una profunda pasión por la tecnología y un compromiso constante con el aprendizaje y la innovación. 
+Estudiante de **Ingeniería Informática** en la Universidad Nacional Experimental de las Telecomunicaciones e Informática (UNETI), con 21 años. Me define una profunda pasión por la tecnología y un compromiso constante con el aprendizaje y la innovación. 
 Mi objetivo es desarrollarme profesionalmente y aplicar mis conocimientos en proyectos desafiantes que aporten valor.
 
 ---
 
 ### 👨‍💻 Sobre Mí
 
-Soy un joven entusiasta y dedicado, actualmente en el **2do semestre de Ingeniería Informática**. Mi formación académica inicial como Bachiller en Ciencias (Colegio Ángel de la Guarda) sentó las bases de mi curiosidad y mi enfoque analítico.
+Soy un joven entusiasta.
 
 **Algunos de mis rasgos personales y profesionales clave son:**
 
@@ -38,11 +38,11 @@ Estoy especialmente interesado y enfocado en las siguientes áreas de la tecnolo
 Me encuentro en un proceso de formación continua, explorando y profundizando en:
 
 * **JavaScript / TypeScript:**
-    * Frameworks y Librerías: `Angular`, `Node.js`, `React.js`, `Next.js`.
+    * Frameworks y Librerías: Angular, Node.js, React.js, Next.js.
 * **Python:**
-    * Frameworks y Librerías: `Django`, `FastAPI`, `Pandas`, `Tensorflow`, `Flask`.
+    * Frameworks y Librerías: Django, FastAPI, Pandas, Tensorflow, Flask.
 * **Bases de Datos SQL:**
-    * Sistemas Gestores: `MySQL`, `PostgreSQL`.
+    * Sistemas Gestores: MySQL, PostgreSQL.
 
 ---
 
