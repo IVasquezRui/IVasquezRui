@@ -1,6 +1,6 @@
 👋 ¡Hola! Soy @IVasquezRui
 
-Estudiante de **Ingeniería Informática** en la Universidad Nacional Experimental de las Telecomunicaciones e Informática (UNETI), con 21 años. Me define una profunda pasión por la tecnología y un compromiso constante con el aprendizaje y la innovación. 
+Estudiante de **Ingeniería Informática** en la Universidad Nacional Experimental de las Telecomunicaciones e Informática (UNETI), con 22 años. Me define una profunda pasión por la tecnología y un compromiso constante con el aprendizaje y la innovación. 
 Mi objetivo es desarrollarme profesionalmente y aplicar mis conocimientos en proyectos desafiantes que aporten valor.
 
 ---
@@ -28,7 +28,7 @@ Estoy especialmente interesado y enfocado en las siguientes áreas de la tecnolo
 * 🤖 **Machine Learning (ML)**
 * 🗃️ **Bases de Datos** (SQL y NoSQL)
 * 📊 **Análisis de Datos (Data Analytics)**
-* 💻 **Desarrollo Web** (Frontend y Backend)
+* 💻 **Desarrollo Web** (Full-Stack)
 * 🧠 **Modelos de Inteligencia Artificial (IA)**
 
 ---
