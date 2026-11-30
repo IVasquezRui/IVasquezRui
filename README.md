@@ -1,7 +1,7 @@
 # 👋 ¡Hola! Soy Iván Vásquez (@IVasquezRui)
 
-**Software Developer | Python (FastAPI), Next.js & TypeScript | AI-Assisted Development**  
-📍 Caracas, Venezuela · Estudiante de Ingeniería Informática en la **UNETI**
+**Software Developer | Python, JavaScript, TypeScript | AI-Assisted Development**  
+📍 Caracas, Venezuela · Estudiante activo en Ingeniería en Informática en la **UNETI**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Iván%20Vásquez-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ivan-manuel-vasquez-rui/)
 [![Portfolio](https://img.shields.io/badge/Portafolio_3D-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://github.com/IVasquezRui/IVasquezRui)
@@ -12,11 +12,11 @@
 
 ### 👨‍💻 Sobre Mí
 
-Soy un desarrollador de software enfocado en construir plataformas web robustas, interfaces reactivas modernas y sistemas potenciados con Inteligencia Artificial. Trabajo integrando arquitecturas contenerizadas, APIs de alto rendimiento y herramientas de IA (agentes, RAG y modelos locales) como copilotos de desarrollo para acelerar el ciclo de entrega con alto rigor técnico.
+Software Developer enfocado en construir plataformas web robustas, interfaces reactivas modernas y sistemas potenciados con Inteligencia Artificial. Trabajo integrando arquitecturas contenerizadas, APIs de alto rendimiento y herramientas de IA (agentes, RAG y modelos locales) como copilotos de desarrollo para acelerar el ciclo de entrega con alto rigor técnico.
 
-* 🚀 **Desarrollo Web & Backend:** Construcción de aplicaciones full-stack con **Next.js (App Router)**, **React**, **TypeScript** y APIs REST rápidas con **Python (FastAPI)**.
-* 🤖 **Sistemas Agénticos & IA Práctica:** Implementación de arquitecturas agénticas con **Model Context Protocol (MCP)**, flujos **RAG** con bases vectoriales (**ChromaDB**) y copilotos con respaldos deterministas.
-* 🛡️ **Seguridad Defensiva & Calidad:** Buenas prácticas OWASP, hardening web (CSP, HSTS, rate limiting) y testing con Pytest y CI/CD con GitHub Actions.
+* 🚀 **Desarrollo Web & Backend:** Construcción de aplicaciones full-stack con **Next.js (App Router)**, **Angualr**, **React**, **TypeScript** y APIs REST rápidas con **Python**.
+* 🤖 **Sistemas Agénticos & IA Práctica:** Implementación de arquitecturas agénticas con **MCP**, flujos **RAG** con bases vectoriales y copilotos con respaldos deterministas.
+* 🛡️ **Seguridad Defensiva & Calidad:** Buenas prácticas OWASP, hardening web y testing con Pytest y CI/CD con GitHub Actions.
 * 📦 **Contenerización & Despliegue:** Entornos de desarrollo y producción estables y reproducibles con **Docker Compose** y Linux.
 
 ---
@@ -24,11 +24,7 @@ Soy un desarrollador de software enfocado en construir plataformas web robustas,
 ### 🚀 Proyectos Destacados
 
 #### 🤖 [SISU — Agente Virtual Académico (SIS-UNETI)](https://github.com/IVasquezRui)
-Asistente virtual institucional con arquitectura de 3 capas (FAQs deterministas, RAG autenticado y escalado a soporte humano):
-- Bucle de agente `Plan → Act → Observe → Verify → Respond` con servidor interno **Model Context Protocol (MCP)** sobre HTTP.
-- Autenticación OAuth 2.1 con tokens RS256/JWKS y scopes por herramienta.
-- Indexación de reglamentos y documentos en **ChromaDB** (Vector DB), caché de sesión con **Redis** y backend en **FastAPI**.
-- Redacción automática de PII y defensas activas contra *Prompt Injection*.
+Asistente virtual institucional.
 
 #### 🛡️ [CENTINELA — Motor IDS/IPS Defensivo & Observatorio de Ciberseguridad](https://github.com/IVasquezRui)
 *Proyecto desarrollado en el Hackathon UNETI IA 2026 (Parque Tecnológico + Más Ciencia · IVIC):*
@@ -38,10 +34,7 @@ Asistente virtual institucional con arquitectura de 3 capas (FAQs deterministas,
 - Cadena de auditoría inmutable con hashes SHA-256 en **PostgreSQL** y panel SOC en tiempo real con **React + SSE**.
 
 #### 🏛️ [SD-UNETI — Portal Institucional Headless](https://github.com/IVasquezRui/SD-UNETI)
-Plataforma institucional moderna preparada para producción:
-- Frontend desacoplado en **Next.js 16 (App Router)**, **React 19** y **TypeScript** con ISR y SEO optimizado.
-- Backend Headless en **WordPress** con **WPGraphQL** y **MariaDB**.
-- 10 flujos de CI/CD en **GitHub Actions** con pentesting automatizado (Nuclei, WPScan) y scripts de automatización idempotentes en Python.
+Proyecto inetrno -> Plataforma institucional moderna preparada y lista para producción.
 
 ---
 
@@ -49,12 +42,12 @@ Plataforma institucional moderna preparada para producción:
 
 | Categoría | Tecnologías |
 | :--- | :--- |
-| **Lenguajes** | Python, TypeScript, JavaScript, SQL, Bash |
-| **Frontend** | Next.js, React, Tailwind CSS, HTML5, CSS3 / SASS |
-| **Backend & APIs** | FastAPI, Node.js, Express, WPGraphQL, REST APIs, SSE |
-| **Inteligencia Artificial** | Model Context Protocol (MCP), RAG, ChromaDB, Embeddings, scikit-learn |
-| **Bases de Datos & Cache** | PostgreSQL, MariaDB, MySQL, Redis, MongoDB |
-| **DevOps & Herramientas** | Docker, Docker Compose, Git, GitHub Actions, Linux (Ubuntu/Debian), Proxmox |
+| **Lenguajes** | Python, TypeScript, JavaScript, SQL |
+| **Frontend** | Next.js, Angular, React, Tailwind CSS, HTML5, CSS3 / SASS |
+| **Backend & APIs** | FastAPI, Node.js, Express.js, REST APIs, SSE |
+| **Inteligencia Artificial** | Model Context Protocol (MCP), RAG, Embeddings, scikit-learn |
+| **Bases de Datos & Cache** | PostgreSQL, MariaDB, MySQL, Redis |
+| **DevOps & Herramientas** | Docker, Git, GitHub Actions, Linux (Ubuntu/Debian), Proxmox |
 
 ---
 
